@@ -1,0 +1,70 @@
+{
+  "pulled_at_utc": "2026-12-12T23:12:41Z",
+  "network": "finney",
+  "netuid": 24,
+  "head_block": 9709408,
+  "name": "ms.computer",
+  "symbol": "\u03c9",
+  "block": 9709408,
+  "tempo": 360,
+  "last_step": 9709283,
+  "blocks_since_last_step": 125,
+  "num_uids": 1024,
+  "max_uids": 1024,
+  "price": 0.009386344672268246,
+  "moving_price": 0.009434601059183478,
+  "owner_coldkey": "5DkBU7R4AHZPapnQgUZ5DTZk8KwsRTctF9eE6RKNgDa4XZXe",
+  "owner_hotkey": "5ELAvsvXL9kU9CMzkFcRiqFjw3QGVgA7MrvEfcHsicv5WvWX",
+  "network_registered_at": 2538424,
+  "mechid": 0,
+  "neurons": 1024,
+  "earners_nonzero": 951,
+  "emission_sum": 295.199999,
+  "emission_median_nonzero": 0.123311241,
+  "emission_median_all": 0.12011426,
+  "emission_max": 107.627836369,
+  "top10": [
+    {
+      "uid": 36,
+      "emission": 107.627836369
+    },
+    {
+      "uid": 61,
+      "emission": 58.324698478
+    },
+    {
+      "uid": 32,
+      "emission": 7.603825963
+    },
+    {
+      "uid": 56,
+      "emission": 0.919504712
+    },
+    {
+      "uid": 58,
+      "emission": 0.788322336
+    },
+    {
+      "uid": 57,
+      "emission": 0.283800572
+    },
+    {
+      "uid": 313,
+      "emission": 0.182817111
+    },
+    {
+      "uid": 114,
+      "emission": 0.180980946
+    },
+    {
+      "uid": 924,
+      "emission": 0.180080653
+    },
+    {
+      "uid": 357,
+      "emission": 0.180073282
+    }
+  ],
+  "validators": 1,
+  "epochs_per_day_approx": 20.0
+}
